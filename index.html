@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tourist Attractions in Indonesia</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">Indonesia Tourism</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#map">Maps</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<header>
+    <h1>Tourist Attractions in Indonesia</h1>
+    <p>Explore Indonesia's Most Beautiful Destinations</p>
+</header>
+
+<!-- Slideshow -->
+<div class="slideshow-container">
+
+    <div class="slide">
+        <img src="images/rajaampat.jpg">
+    </div>
+
+    <div class="slide">
+        <img src="images/borobudur.jpg">
+    </div>
+
+    <div class="slide">
+        <img src="images/bromo.jpg">
+    </div>
+
+    <div class="slide">
+        <img src="images/labuanbajo.jpg">
+    </div>
+
+    <div class="slide">
+        <img src="images/tobalake.jpg">
+    </div>
+
+</div>
+
+<!-- Search -->
+<div class="search-box">
+    <input type="text" id="searchInput"
+        placeholder="Search tourist attractions...">
+</div>
+
+<!-- Tourist Cards -->
+<section id="destinations" class="container">
+
+    <div class="card">
+        <img src="images/rajaampat.jpg">
+        <div class="content">
+            <h2>Raja Ampat</h2>
+            <p><b>Location:</b> Raja Ampat Regency, Southwest Papua, Indonesia</p>
+            <p>Famous for its beautiful islands and marine biodiversity.</p>
+            <button onclick="changeMap('Raja Ampat Indonesia')">
+                View on Map
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/borobudur.jpg">
+        <div class="content">
+            <h2>Borobudur Temple</h2>
+            <p><b>Location:</b> Magelang, Central Java, Indonesia</p>
+            <p>The largest Buddhist temple in the world.</p>
+            <button onclick="changeMap('Borobudur Temple Indonesia')">
+                View on Map
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/bromo.jpg">
+        <div class="content">
+            <h2>Mount Bromo</h2>
+            <p><b>Location:</b> East Java, Indonesia</p>
+            <p>Popular volcano with spectacular sunrise views.</p>
+            <button onclick="changeMap('Mount Bromo Indonesia')">
+                View on Map
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/labuanbajo.jpg">
+        <div class="content">
+            <h2>Labuan Bajo</h2>
+            <p><b>Location:</b> East Nusa Tenggara, Indonesia</p>
+            <p>Gateway to Komodo National Park.</p>
+            <button onclick="changeMap('Labuan Bajo Indonesia')">
+                View on Map
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/tobalake.jpg">
+        <div class="content">
+            <h2>Lake Toba</h2>
+            <p><b>Location:</b> North Sumatra, Indonesia</p>
+            <p>The largest volcanic lake in Southeast Asia.</p>
+            <button onclick="changeMap('Lake Toba Indonesia')">
+                View on Map
+            </button>
+        </div>
+    </div>
+
+</section>
+
+<!-- Google Maps -->
+<section id="map">
+    <h2>Tourist Location Map</h2>
+
+    <iframe
+        id="touristMap"
+        src="https://www.google.com/maps?q=Raja+Ampat+Indonesia&output=embed">
+    </iframe>
+</section>
+
+<!-- Back To Top -->
+<button id="backToTop">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
